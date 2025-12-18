@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Tasks Day-11</title>
+</head>
+
+<body>
+
+    <!-- Task-1 -->
+    <h4>1.Write a function to add two numbers and return the result.</h4>
+    <script>
+        function addNumbers(a1, b1) {
+            sum1 = a1 + b1;
+            return a1 + " + " + b1 + " = " + sum1;
+        }
+
+
+        let result1 = addNumbers(5, 10);
+        console.log(result1);
+        document.write(result1); 
+    </script>
+
+    <!-- Task-2 -->
+    <h4>2.Create a program that checks if a number is positive, negative, or zero.</h4>
+    <script>
+        function checkNumber(a2) {
+            if (a2 > 0) {
+                result2 = a2 + " is Positive";
+            } else if (a2 < 0) {
+                result2 = a2 + " is Negative";
+            } else {
+                result2 = a2 + " is Zero";
+            }
+            return result2;
+        }
+
+        let output2 = checkNumber(-5);
+        console.log(output2);
+        document.write(output2);
+    </script>
+
+    <!-- Task-3 -->
+    <h4>3.Use a for loop to print numbers from 1 to 10.</h4>
+    <script>
+        function printNumbers(a3) {
+            result3 = "";
+            for (let i = 1; i <= a3; i++) {
+                result3 += i + "<br>";
+            }
+            return result3;
+        }
+
+        let output3 = printNumbers(10);
+        console.log(output3);
+        document.write(output3);
+    </script>
+
+
+    <!-- Task-4 -->
+    <h4>4.Use a while loop to count down from 5 to 1.</h4>
+    <script>
+        function countDown(a4) {
+            result4 = "";
+            while (a4 >= 1) {
+                result4 += a4 + "<br>";
+                a4--;
+            }
+            return result4;
+        }
+
+        let output4 = countDown(5);
+        console.log(output4);
+        document.write(output4);
+    </script>
+
+
+    <!-- Task-5 -->
+    <h4>5.Create an object representing a car (model, year, color), and display its properties.</h4>
+    <script>
+        function showCarDetails() {
+            car5 = {
+                model: "Swift",
+                year: 2022,
+                color: "Red"
+            };
+
+            result5 =
+                "Model: " + car5.model + "<br>" +
+                "Year: " + car5.year + "<br>" +
+                "Color: " + car5.color;
+
+            return result5;
+        }
+
+        let output5 = showCarDetails();
+        console.log(output5);
+        document.write(output5);
+    </script>
+
+    <!-- Task-6 -->
+    <h4>6.Add and remove elements from an array of fruits.</h4>
+    <script>
+        function manageFruits() {
+            fruit6 = ["Apple", "Banana", "Orange"];
+
+            document.write("Original Array: ", fruit6, "<br>");
+            fruit6.push("Mango");
+            fruit6.unshift("Grapes");
+            result6 = "Fruits: " + fruit6.join(", ");
+
+            document.write("Fruits added Array: ", result6, "<br>");
+
+
+
+            fruit6.pop();
+            fruit6.shift();
+
+            result6 = "Fruits: " + fruit6.join(", ");
+            return "Fruits removed array : " + result6;
+        }
+
+        let output6 = manageFruits();
+        console.log(output6);
+        document.write(output6);
+    </script>
+
+
+    <!-- Task-7 -->
+    <h4>7.Write a function to check if a number is prime.</h4>
+    <script>
+        function checkPrime(a7) {
+            if (a7 <= 1) {
+                result7 = a7 + " is not a Prime Number";
+            } else {
+                let isPrime7 = true;
+
+                for (let i = 2; i <= Math.sqrt(a7); i++) {
+                    if (a7 % i === 0) {
+                        isPrime7 = false;
+                        break;
+                    }
+                }
+
+                if (isPrime7) {
+                    result7 = a7 + " is a Prime Number";
+                } else {
+                    result7 = a7 + " is not a Prime Number";
+                }
+            }
+            return result7;
+        }
+
+        let output7 = checkPrime(7);
+        console.log(output7);
+        document.write(output7);
+    </script>
+
+
+    <!-- Task-8 -->
+    <h4>8.Create a program that calculates the factorial of a number.</h4>
+    <script>
+        function factorial(a8) {
+            result8 = 1;
+
+            for (let i = 1; i <= a8; i++) {
+                result8 *= i;
+            }
+
+            return "Factorial of " + a8 + " is " + result8;
+        }
+
+        let output8 = factorial(5);
+        console.log(output8);
+        document.write(output8);
+    </script>
+
+
+    <!-- Task-9-->
+    <h4>9.Create a function that returns the largest number in an array.</h4>
+    <script>
+        function largestNumber(array9) {
+            result9 = array9[0];
+
+            for (let i = 1; i < array9.length; i++) {
+                if (array9[i] > result9) {
+                    result9 = array9[i];
+                }
+            }
+
+            return "Largest number is " + result9;
+        }
+
+        let numbers9 = [10, 45, 23, 89, 34];
+        document.write("Original Array :", numbers9, "<br>")
+        let output9 = largestNumber(numbers9);
+
+        console.log(output9);
+        document.write(output9);
+    </script>
+
+
+    <!-- Task-10-->
+    <h4>10.Create a nested object, and access inner values.</h4>
+    <script>
+        function showStudentDetails() {
+            student10 = {
+                name: "Arun",
+                age: 20,
+                address: {
+                    city: "Chennai",
+                    state: "Tamil Nadu",
+                    pincode: 600001
+                }
+            };
+
+            result10 =
+                "Name: " + student10.name + "<br>" +
+                "Age: " + student10.age + "<br>" +
+                "Address: " + student10.address + "<br>" +
+
+                "City: " + student10.address.city + "<br>" +
+                "State: " + student10.address.state + "<br>" +
+                "Pincode: " + student10.address.pincode;
+
+            return result10;
+        }
+
+        let output10 = showStudentDetails();
+        console.log(output10);
+        document.write(output10);
+    </script>
+
+
+    <!-- Task-11 -->
+    <h4>11.Use switch to display the day of the week based on a number (1–7).</h4>
+    <script>
+        function getDay(a11) {
+            switch (a11) {
+                case 1:
+                    result11 = "Sunday";
+                    break;
+                case 2:
+                    result11 = "Monday";
+                    break;
+                case 3:
+                    result11 = "Tuesday";
+                    break;
+                case 4:
+                    result11 = "Wednesday";
+                    break;
+                case 5:
+                    result11 = "Thursday";
+                    break;
+                case 6:
+                    result11 = "Friday";
+                    break;
+                case 7:
+                    result11 = "Saturday";
+                    break;
+                default:
+                    result11 = "Invalid day number";
+            }
+            document.write("Day no: ", a11, "<br>")
+            return result11;
+        }
+
+        let output11 = getDay(3);
+        document.write("Day: ",)
+        console.log(output11);
+        document.write(output11);
+    </script>
+
+    <!-- Task-12 -->
+    <h4>12.Use Math.random() to simulate a dice roll (1 to 6).</h4>
+    <script>
+        function rollDice() {
+            num = Math.floor(Math.random() * 6) + 1;
+            return "Dice rolled : " + num;
+        }
+
+        let result12 = rollDice();
+        console.log(result12);
+        document.write(result12);
+    </script>
+
+    <!-- Task-13-->
+    <h4>13.Create a function that reverses a string and prints it.</h4>
+    <script>
+        function reverseString(str13) {
+            // Split the string into array, reverse it, join it back
+            result13 = str13.split("").reverse().join("");
+            return "Original String: " + str13 + "<br>Reversed String: " + result13;
+        }
+
+        let output13 = reverseString("Hello World");
+        console.log(output13);
+        document.write(output13);
+    </script>
+
+
+    <!-- Task-14 -->
+    <h4>14.Use increment (++) and decrement (--) operators on a variable.</h4>
+    <script>
+        function incrementDecrement(num14) {
+            res = num14;
+            result14 = "Original value: " + num14 + "<br>";
+
+            // Increment
+            res++;
+            result14 += "After increment (++): " + res + "<br>";
+
+            // Decrement
+            num14--;
+            result14 += "After decrement (--): " + num14;
+
+            return result14;
+        }
+
+        let output14 = incrementDecrement(10);
+        console.log(output14);
+        document.write(output14);
+    </script>
+
+
+    <!-- Task-14-->
+    <h4>15.Write a program to swap two numbers using a third variable.</h4>
+    <script>
+        function swapNumbers(a15, b15) {
+            result15 = "Before Swap: a = " + a15 + ", b = " + b15 + "<br>";
+
+            // Swap using a temporary variable
+            temp15 = a15;
+            a15 = b15;
+            b15 = temp15;
+
+            result15 += "After Swap: a = " + a15 + ", b = " + b15;
+            return result15;
+        }
+
+        let output15 = swapNumbers(5, 10);
+        console.log(output15);
+        document.write(output15);
+    </script>
+
+
+    <!-- Task-16-->
+    <h4>16.Write a program to find the largest of 3 numbers using logical operators.</h4>
+    <script>
+        function largestOfThree(a16, b16, c16) {
+            document.write("Array: [ ", a16, ", ", b16, ", ", c16, "] <br> ")
+            if (a16 >= b16 && a16 >= c16) {
+                result16 = "Largest number is " + a16;
+            } else if (a16 >= b16 && a16 <= c16) {
+                result16 = "Largest number is " + c16;
+            } else {
+                result16 = "Largest number is " + b16;
+            }
+
+            return result16;
+        }
+
+        let output16 = largestOfThree(15, 42, 27);
+        console.log(output16);
+        document.write(output16);
+    </script>
+
+
+    <!-- Task-17 -->
+    <h4>17.Create a calculator that supports +, -, *, /, and % operators using if-else.</h4>
+    <script>
+        function calculator(a17, b17, operator17) {
+            if (operator17 === "+") {
+                result17 = a17 + b17;
+            } else if (operator17 === "-") {
+                result17 = a17 - b17;
+            } else if (operator17 === "*") {
+                result17 = a17 * b17;
+            } else if (operator17 === "/") {
+                result17 = a17 / b17;
+            } else if (operator17 === "%") {
+                result17 = a17 % b17;
+            } else {
+                result17 = "Invalid operator";
+            }
+            document.write(a17, operator17, b17, " = ?<br>")
+            return "Result: " + result17;
+        }
+
+        let output17 = calculator(15, 4, "%");
+        console.log(output17);
+        document.write(output17);
+    </script>
+
+    <!-- Task-18 -->
+    <h4>18.Check whether a number is even or odd using modulus operator.</h4>
+    <script>
+        function checkEvenOdd(a18) {
+            if (a18 % 2 === 0) {
+                result18 = a18 + " is Even";
+            } else {
+                result18 = a18 + " is Odd";
+            }
+
+            return result18;
+        }
+
+        let output18 = checkEvenOdd(15);
+        console.log(output18);
+        document.write(output18);
+    </script>
+
+
+    <!-- Task19-->
+    <h4>19.Use ternary operator to check if age >= 18 (Eligible for vote).</h4>
+    <script>
+        function checkVoting(age19) {
+            result19 = (age19 >= 18)
+                ? age19 + " is Eligible for Vote"
+                : age19 + " is Not Eligible for Vote";
+
+            return result19;
+        }
+
+        let output19 = checkVoting(20);
+        console.log(output19);
+        document.write(output19);
+    </script>
+
+
+    <!-- Task-20 -->
+    <h4>20.Demonstrate the difference between == and === operators.</h4>
+    <script>
+        function compareValues(a20, b20) {
+
+            document.write("a = ", a20, "<br>");
+            document.write("Type of a :", typeof (a20), "<br>");
+            document.write("b = ", b20, "<br>");
+            document.write("Type of b:", typeof (b20), "<br>");
+
+
+            if (a20 == b20) {
+                result20 = "a == b: Values are Equal<br>";
+                if (a20 === b20) {
+                    result20 += "a === b : Types are Equal";
+                }
+                else {
+                    result20 += "a === b : Types are Not Equal";
+                }
+
+            } else {
+                result20 = "a == b : Values are Not Equal<br>";
+            }
+
+
+
+            return result20;
+        }
+
+        let output20 = compareValues(5, "5");
+        console.log(output20);
+        document.write(output20);
+    </script>
+
+
+    <!-- Task-21 -->
+    <h4>21.Create a program to check if a number is divisible by both 3 and 5.</h4>
+    <script>
+        function checkDivisible(a21) {
+            if (a21 % 3 === 0 && a21 % 5 === 0) {
+                result21 = a21 + " is divisible by both 3 and 5";
+            } else {
+                result21 = a21 + " is not divisible by both 3 and 5";
+            }
+
+            return result21;
+        }
+
+        let output21 = checkDivisible(15);
+        console.log(output21);
+        document.write(output21);
+    </script>
+
+    <!-- Task-22 -->
+    <h4>22.Use assignment operators (+=, -=) to modify values inside a loop.</h4>
+    <script>
+        function modifyValue() {
+            a22 = 0;
+            result22 = "";
+
+            for (let i = 1; i <= 5; i++) {
+                a22 += i;   // add i to a22
+                result22 += "After += " + i + " : " + a22 + "<br>";
+            }
+
+            for (let j = 1; j <= 3; j++) {
+                a22 -= j;   // subtract j from a22
+                result22 += "After -= " + j + " : " + a22 + "<br>";
+            }
+
+            return result22;
+        }
+
+        let output22 = modifyValue();
+        console.log(output22);
+        document.write(output22);
+    </script>
+
+    <!-- Task-23 -->
+    <h4>23.Find the square and cube of a number using the ** operator.</h4>
+    <script>
+        function squareAndCube(a23) {
+            square23 = a23 ** 2;
+            cube23 = a23 ** 3;
+
+            result23 =
+                "Number: " + a23 + "<br>" +
+                "Square: " + square23 + "<br>" +
+                "Cube: " + cube23;
+
+            return result23;
+        }
+
+        let output23 = squareAndCube(4);
+        console.log(output23);
+        document.write(output23);
+    </script>
+
+
+    <!-- Task-24 -->
+    <h4>24.Check if a given year is a century year (ends with 00 and divisible by 400).</h4>
+    <script>
+        function checkCenturyYear(year24) {
+
+            if (year24 % 100 === 0 && year24 % 400 === 0) {
+                result24 = year24 + " is a Century Year";
+            } else {
+                result24 = year24 + " is not a Century Year";
+            }
+
+            return result24;
+        }
+
+        let output24 = checkCenturyYear(2000);
+        console.log(output24);
+        document.write(output24);
+    </script>
+
+    <!-- Task-25 -->
+    <h4>25.Write a program to check if a character is a vowel or consonant.</h4>
+    <script>
+        function checkVowel(char25) {
+            char25 = char25.toLowerCase();
+
+            if (
+                char25 === "a" ||
+                char25 === "e" ||
+                char25 === "i" ||
+                char25 === "o" ||
+                char25 === "u"
+            ) {
+                result25 = char25 + " is a Vowel";
+            } else {
+                result25 = char25 + " is a Consonant";
+            }
+
+            return result25;
+        }
+
+        let output25 = checkVowel("E");
+        console.log(output25);
+        document.write(output25);
+    </script>
+
+
+    <!-- Task-26-->
+    <h4>26.Use if-else to check if a number is a multiple of 10</h4>
+    <script>
+        function checkMultipleOfTen(a26) {
+            if (a26 % 10 === 0) {
+                result26 = a26 + " is a multiple of 10";
+            } else {
+                result26 = a26 + " is not a multiple of 10";
+            }
+
+            return result26;
+        }
+
+        let output26 = checkMultipleOfTen(50);
+        console.log(output26);
+        document.write(output26);
+    </script>
+
+
+    <!-- Task-27-->
+    <h4>27.Compare two numbers and print the greater one.</h4>
+    <script>
+        function compareNumbers(a27, b27) {
+            if (a27 > b27) {
+                result27 = a27 + " is greater than " + b27;
+            } else if (b27 > a27) {
+                result27 = b27 + " is greater than " + a27;
+            } else {
+                result27 = "Both numbers are equal";
+            }
+
+            return result27;
+        }
+
+        let output27 = compareNumbers(25, 18);
+        console.log(output27);
+        document.write(output27);
+    </script>
+
+
+    <!-- Task-28 -->
+    <h4>28.Use switch to build a simple calculator (+, -, *, /).</h4>
+    <script>
+        function calculatorSwitch(a28, b28, operator28) {
+            document.write(a28, operator28, b28, " = ? <br>")
+            switch (operator28) {
+                case "+":
+                    result28 = a28 + b28;
+                    break;
+                case "-":
+                    result28 = a28 - b28;
+                    break;
+                case "*":
+                    result28 = a28 * b28;
+                    break;
+                case "/":
+                    result28 = a28 / b28;
+                    break;
+                default:
+                    result28 = "Invalid operator";
+            }
+
+            return "Result: " + result28;
+        }
+
+        let output28 = calculatorSwitch(20, 5, "*");
+        console.log(output28);
+        document.write(output28);
+    </script>
+
+
+    <!-- Task-29-->
+    <h4>29.Use ternary operator to determine if a number is negative or not.</h4>
+    <script>
+        function checkNegative(a29) {
+            result29 = (a29 < 0)
+                ? a29 + " is a Negative Number"
+                : a29 + " is Not a Negative Number";
+
+            return result29;
+        }
+
+        let output29 = checkNegative(-7);
+        console.log(output29);
+        document.write(output29);
+    </script>
+
+
+    <!-- Task-30 -->
+    <h4>30.Create a program to categorize age: child </h4>
+    <script>
+        function categorizeAge(age30) {
+            if (age30 < 13) {
+                result30 = age30 + " is a Child";
+            } else if (age30 >= 13 && age30 <= 19) {
+                result30 = age30 + " is a Teen";
+            } else if (age30 >= 20 && age30 <= 59) {
+                result30 = age30 + " is an Adult";
+            } else {
+                result30 = age30 + " is a Senior";
+            }
+
+            return result30;
+        }
+
+        let output30 = categorizeAge(45);
+        console.log(output30);
+        document.write(output30);
+    </script>
+
+
+    <!-- Task-31 -->
+    <h4>31.Check if a string is empty using if statement.</h4>
+    <script>
+        function checkEmptyString(str31) {
+            if (str31 === "") {
+                result31 = "The string is empty";
+            } else {
+                result31 = "The string is not empty";
+            }
+
+            return result31;
+        }
+
+        let output31 = checkEmptyString("");
+        console.log(output31);
+        document.write(output31);
+    </script>
+
+
+    <!-- Task-32 -->
+    <h4>32.Use switch to determine the number of days in a given month (by name).</h4>
+    <script>
+        function getDaysInMonth(month32) {
+            month32 = month32.toLowerCase();
+
+            switch (month32) {
+                case "january":
+                case "march":
+                case "may":
+                case "july":
+                case "august":
+                case "october":
+                case "december":
+                    result32 = month32 + " has 31 days";
+                    break;
+
+                case "april":
+                case "june":
+                case "september":
+                case "november":
+                    result32 = month32 + " has 30 days";
+                    break;
+
+                case "february":
+                    result32 = month32 + " has 28 days";
+                    break;
+
+                default:
+                    result32 = "Invalid month name";
+            }
+
+            return result32;
+        }
+
+        let output32 = getDaysInMonth("February");
+        console.log(output32);
+        document.write(output32);
+    </script>
+
+
+
+    <!-- Task-33 -->
+    <h4>33.Use if-else to check whether a triangle is valid (sum of 3 angles = 180).</h4>
+    <script>
+        function checkTriangle(a33, b33, c33) {
+            if (a33 + b33 + c33 === 180) {
+                result33 = "The triangle is valid";
+            } else {
+                result33 = "The triangle is not valid";
+            }
+
+            return result33;
+        }
+
+        let output33 = checkTriangle(60, 60, 60);
+        console.log(output33);
+        document.write(output33);
+    </script>
+
+
+    <!-- Task-34 -->
+    <h4>34.Print the first 10 multiples of 3</h4>
+    <script>
+        function printMultiplesOfThree() {
+            result34 = "";
+
+            for (let i = 1; i <= 10; i++) {
+                result34 += (3 * i) + "<br>";
+            }
+
+            return result34;
+        }
+
+        let output34 = printMultiplesOfThree();
+        console.log(output34);
+        document.write(output34);
+    </script>
+
+
+    <!-- Task-35 -->
+    <h4>35.Create a countdown timer (from 10 to 1 using while loop)</h4>
+    <script>
+        function countdownTimer() {
+            count35 = 10;
+            result35 = "";
+
+            while (count35 >= 1) {
+                result35 += count35 + "<br>";
+                count35--;
+            }
+
+            return result35;
+        }
+
+        let output35 = countdownTimer();
+        console.log(output35);
+        document.write(output35);
+    </script>
+
+
+</body>
+
+</html>
